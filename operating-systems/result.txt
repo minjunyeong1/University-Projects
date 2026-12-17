@@ -1,0 +1,179 @@
+[0 ] R SE->SE (R) SE
+[0 ] A SE->SE (R) SE
+[0 ] L SE->SE (R) SE
+[1 ] R SE->NW (L) SE
+[1 ] A SE->NW (L) SE
+[1 ] R SE->NW (L) NE
+[1 ] A SE->NW (L) NE
+[1 ] R SE->NW (L) NW
+[1 ] A SE->NW (L) NW
+[1 ] L SE->NW (L) SE
+[1 ] L SE->NW (L) NE
+[1 ] L SE->NW (L) NW
+[2 ] R SE->NW (L) SE
+[2 ] A SE->NW (L) SE
+[2 ] R SE->NW (L) NE
+[2 ] A SE->NW (L) NE
+[2 ] R SE->NW (L) NW
+[2 ] A SE->NW (L) NW
+[2 ] L SE->NW (L) SE
+[2 ] L SE->NW (L) NE
+[2 ] L SE->NW (L) NW
+[4 ] R SW->NE (L) SW
+[4 ] A SW->NE (L) SW
+[4 ] R SW->NE (L) SE
+[4 ] A SW->NE (L) SE
+[4 ] R SW->NE (L) NE
+[4 ] A SW->NE (L) NE
+[4 ] L SW->NE (L) SW
+[4 ] L SW->NE (L) SE
+[4 ] L SW->NE (L) NE
+[5 ] R SE->NE (S) SE
+[5 ] A SE->NE (S) SE
+[5 ] R SE->NE (S) NE
+[5 ] A SE->NE (S) NE
+[5 ] L SE->NE (S) SE
+[5 ] L SE->NE (S) NE
+[6 ] R SE->SE (R) SE
+[6 ] A SE->SE (R) SE
+[6 ] L SE->SE (R) SE
+[7 ] R SE->NE (S) SE
+[7 ] A SE->NE (S) SE
+[8 ] R SE->NW (L) SE
+[9 ] R NE->SW (L) SW
+[9 ] A NE->SW (L) SW
+[9 ] R NE->SW (L) SE
+[10] R SE->SE (R) SE
+[11] R NE->NW (S) NE
+[11] A NE->NW (S) NE
+[11] R NE->NW (S) NW
+[11] A NE->NW (S) NW
+[11] L NE->NW (S) NE
+[11] L NE->NW (S) NW
+[12] R NW->SE (L) SW
+[13] R NE->NE (R) NE
+[13] A NE->NE (R) NE
+[13] L NE->NE (R) NE
+[14] R NW->SW (S) SW
+[15] R NE->NE (R) NE
+[15] A NE->NE (R) NE
+[15] L NE->NE (R) NE
+[16] R NE->SW (L) SW
+[17] R SE->NW (L) SE
+[18] R NW->SW (S) SW
+[3 ] R NE->NW (S) NE
+[3 ] A NE->NW (S) NE
+[3 ] R NE->NW (S) NW
+[3 ] A NE->NW (S) NW
+[3 ] L NE->NW (S) NE
+[3 ] L NE->NW (S) NW
+[7 ] R SE->NE (S) NE
+[7 ] A SE->NE (S) NE
+[7 ] L SE->NE (S) SE
+[7 ] L SE->NE (S) NE
+[8 ] A SE->NW (L) SE
+[8 ] R SE->NW (L) NE
+[8 ] A SE->NW (L) NE
+[8 ] R SE->NW (L) NW
+[8 ] A SE->NW (L) NW
+[8 ] L SE->NW (L) SE
+[8 ] L SE->NW (L) NE
+[9 ] A NE->SW (L) SE
+[9 ] R NE->SW (L) NE
+[9 ] A NE->SW (L) NE
+[9 ] L NE->SW (L) SW
+[9 ] L NE->SW (L) SE
+[9 ] L NE->SW (L) NE
+[10] A SE->SE (R) SE
+[10] L SE->SE (R) SE
+[12] A NW->SE (L) SW
+[12] R NW->SE (L) SE
+[12] A NW->SE (L) SE
+[12] R NW->SE (L) NW
+[19] R SW->SE (S) SW
+[20] R NW->NW (R) NW
+[21] R SE->SE (R) SE
+[22] R SE->NE (S) SE
+[23] R SE->SE (R) SE
+[24] R NE->NE (R) NE
+[24] A NE->NE (R) NE
+[24] L NE->NE (R) NE
+[25] R SW->NE (L) SW
+[26] R NE->NE (R) NE
+[26] A NE->NE (R) NE
+[26] L NE->NE (R) NE
+[27] R SE->SE (R) SE
+[28] R SE->SE (R) SE
+[29] R NE->NW (S) NE
+[29] A NE->NW (S) NE
+[29] R NE->NW (S) NW
+[30] R SE->SE (R) SE
+[31] R SW->SE (S) SW
+[8 ] L SE->NW (L) NW
+[12] A NW->SE (L) NW
+[12] L NW->SE (L) SW
+[12] L NW->SE (L) SE
+[12] L NW->SE (L) NW
+[14] A NW->SW (S) SW
+[14] R NW->SW (S) NW
+[14] A NW->SW (S) NW
+[14] L NW->SW (S) SW
+[14] L NW->SW (S) NW
+[16] A NE->SW (L) SW
+[16] R NE->SW (L) SE
+[16] A NE->SW (L) SE
+[16] R NE->SW (L) NE
+[20] A NW->NW (R) NW
+[20] L NW->NW (R) NW
+[29] A NE->NW (S) NW
+[29] L NE->NW (S) NE
+[29] L NE->NW (S) NW
+[16] A NE->SW (L) NE
+[16] L NE->SW (L) SW
+[16] L NE->SW (L) SE
+[16] L NE->SW (L) NE
+[17] A SE->NW (L) SE
+[17] R SE->NW (L) NE
+[17] A SE->NW (L) NE
+[17] R SE->NW (L) NW
+[17] A SE->NW (L) NW
+[17] L SE->NW (L) SE
+[17] L SE->NW (L) NE
+[17] L SE->NW (L) NW
+[18] A NW->SW (S) SW
+[18] R NW->SW (S) NW
+[18] A NW->SW (S) NW
+[18] L NW->SW (S) SW
+[18] L NW->SW (S) NW
+[19] A SW->SE (S) SW
+[19] R SW->SE (S) SE
+[19] A SW->SE (S) SE
+[19] L SW->SE (S) SW
+[19] L SW->SE (S) SE
+[21] A SE->SE (R) SE
+[21] L SE->SE (R) SE
+[22] A SE->NE (S) SE
+[22] R SE->NE (S) NE
+[22] A SE->NE (S) NE
+[22] L SE->NE (S) SE
+[22] L SE->NE (S) NE
+[23] A SE->SE (R) SE
+[23] L SE->SE (R) SE
+[25] A SW->NE (L) SW
+[25] R SW->NE (L) SE
+[25] A SW->NE (L) SE
+[25] R SW->NE (L) NE
+[25] A SW->NE (L) NE
+[25] L SW->NE (L) SW
+[25] L SW->NE (L) SE
+[25] L SW->NE (L) NE
+[27] L SE->SE (R) SE
+[28] A SE->SE (R) SE
+[28] L SE->SE (R) SE
+[30] A SE->SE (R) SE
+[30] L SE->SE (R) SE
+[31] A SW->SE (S) SW
+[31] R SW->SE (S) SE
+[31] A SW->SE (S) SE
+[31] L SW->SE (S) SW
+[31] L SW->SE (S) SE
